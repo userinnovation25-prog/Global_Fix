@@ -185,11 +185,13 @@ function renderTestimonials() {
 }
 
 function renderFooter() {
+  const basePath = window.GLOBAL_FIX_BASE || "";
+
   document.getElementById("footer").innerHTML = `
     <div class="footer__inner">
       <div class="footer__grid">
         <div class="footer__brand">
-          <img class="footer__logo" src="assets/images/logo.jpeg" alt="Global Fix" width="62" height="62" loading="lazy" />
+          <img class="footer__logo" src="${basePath}assets/images/logo.jpeg" alt="Global Fix" width="62" height="62" loading="lazy" />
           <h2>Global Fix</h2>
           <p>Especialistas en reformas integrales, remodelaciones y adecuación de espacios para España y Europa.</p>
         </div>

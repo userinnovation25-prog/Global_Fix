@@ -6,7 +6,7 @@
     <link
       rel="icon"
       type="image/png"
-      href="/assets/images/logo_nav.jpeg"
+      href="global-fix/assets/images/logo_nav.jpeg"
     />
     <title>Global Fix | Remodelaciones en España</title>
     <meta
@@ -23,16 +23,12 @@
     <meta property="og:description" content="Transformamos espacios con calidad." />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="es_ES" />
-    <meta property="og:image" content="assets/images/logo.jpeg" />
+    <meta property="og:image" content="global-fix/assets/images/logo.jpeg" />
     <link rel="canonical" href="https://globalfix.es/" />
     <link rel="preconnect" href="https://images.unsplash.com" />
-    <link rel="stylesheet" href="/global-fix/css/variables.css" />
-    <link rel="stylesheet" href="/global-fix/css/animations.css" />
-    <link rel="stylesheet" href="/global-fix/css/styles.css" />
-     <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
-    />
+    <link rel="stylesheet" href="global-fix/css/variables.css" />
+    <link rel="stylesheet" href="global-fix/css/animations.css" />
+    <link rel="stylesheet" href="global-fix/css/styles.css" />
   </head>
   <body>
     <canvas id="waveCanvas" aria-hidden="true"></canvas>
@@ -50,9 +46,12 @@
       <footer id="footer" class="footer"></footer>
     </div>
 
-    <script src="/global-fix/js/navbar.js" defer></script>
-    <script src="/global-fix/js/carousel.js" defer></script>
-    <script src="/global-fix/js/animations.js" defer></script>
-    <script src="/global-fix/js/main.js" defer></script>
+    <script>
+      window.GLOBAL_FIX_BASE = "global-fix/";
+    </script>
+    <script src="global-fix/js/navbar.js" defer></script>
+    <script src="global-fix/js/carousel.js" defer></script>
+    <script src="global-fix/js/animations.js" defer></script>
+    <script src="global-fix/js/main.js" defer></script>
   </body>
 </html>

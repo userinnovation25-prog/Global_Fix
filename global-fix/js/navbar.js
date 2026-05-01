@@ -1,10 +1,11 @@
 function initNavbar() {
   const navbar = document.getElementById("navbar");
+  const basePath = window.GLOBAL_FIX_BASE || "";
 
   navbar.innerHTML = `
     <nav class="nav" aria-label="Navegación principal">
       <a class="brand" href="#hero" aria-label="Global Fix - Inicio">
-        <img class="brand__mark" src="assets/images/logo_nav.jpeg" alt="Global Fix" width="48" height="48" />
+        <img class="brand__mark" src="${basePath}assets/images/logo_nav.jpeg" alt="Global Fix" width="48" height="48" />
         <span class="brand__text">
           <span class="brand__name">Global Fix</span>
           <span class="brand__tagline">Reformas europeas</span>
